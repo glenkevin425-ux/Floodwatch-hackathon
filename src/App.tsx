@@ -16,12 +16,12 @@ type Sensor = {
 
 const baseSensors: Sensor[] = [
   { id:'FW-001', name:'Nairobi River · Museum Hill', area:'Westlands', x:49, y:18, level:31, rate:0.4, risk:'Low', battery:96, signal:'Strong', updated:'14 sec ago', history:[25,26,25,27,26,28,29,31] },
-  { id:'FW-002', name:'Nairobi River · Gikomba', area:'Kamukunji', x:58, y:39, level:68, rate:2.8, risk:'High', battery:88, signal:'Strong', updated:'8 sec ago', history:[37,39,42,48,53,59,64,68] },
-  { id:'FW-003', name:'Mathare River · Mlango', area:'Mathare', x:67, y:24, level:54, rate:1.7, risk:'Elevated', battery:91, signal:'Good', updated:'21 sec ago', history:[32,34,37,40,44,47,51,54] },
-  { id:'FW-004', name:'Ngong River · Mukuru', area:'Embakasi South', x:63, y:70, level:82, rate:4.6, risk:'Critical', battery:73, signal:'Good', updated:'5 sec ago', history:[43,45,48,54,62,69,77,82] },
-  { id:'FW-005', name:'Nairobi River · Kibera', area:'Kibra', x:34, y:65, level:47, rate:1.1, risk:'Elevated', battery:84, signal:'Fair', updated:'34 sec ago', history:[29,30,32,35,38,41,44,47] },
+  { id:'FW-002', name:'Nairobi River · Gikomba', area:'Kamukunji', x:58, y:39, level:42, rate:0.6, risk:'Elevated', battery:88, signal:'Strong', updated:'8 sec ago', history:[34,35,36,37,39,40,41,42] },
+  { id:'FW-003', name:'Mathare River · Mlango', area:'Mathare', x:67, y:24, level:34, rate:0.5, risk:'Low', battery:91, signal:'Good', updated:'21 sec ago', history:[28,29,30,31,32,33,33,34] },
+  { id:'FW-004', name:'Ngong River · Mukuru', area:'Embakasi South', x:63, y:70, level:48, rate:0.8, risk:'Elevated', battery:73, signal:'Good', updated:'5 sec ago', history:[36,37,39,41,43,45,47,48] },
+  { id:'FW-005', name:'Nairobi River · Kibera', area:'Kibra', x:34, y:65, level:37, rate:0.4, risk:'Low', battery:84, signal:'Fair', updated:'34 sec ago', history:[27,28,29,31,32,34,35,37] },
   { id:'FW-006', name:'Kawangware drainage', area:'Dagoretti North', x:22, y:47, level:22, rate:0.2, risk:'Low', battery:98, signal:'Strong', updated:'18 sec ago', history:[20,19,21,20,21,21,22,22] },
-  { id:'FW-007', name:'Ruai channel · Eastern', area:'Njiru', x:83, y:52, level:39, rate:0.8, risk:'Low', battery:89, signal:'Good', updated:'42 sec ago', history:[25,27,28,30,32,34,37,39] },
+  { id:'FW-007', name:'Ruai channel · Eastern', area:'Njiru', x:83, y:52, level:29, rate:0.3, risk:'Low', battery:89, signal:'Good', updated:'42 sec ago', history:[23,24,25,26,27,27,28,29] },
 ]
 
 const riskOrder: Risk[] = ['Low','Elevated','High','Critical']
