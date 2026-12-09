@@ -47,3 +47,9 @@ The Nairobi case-study areas are informed by publicly reported flood-prone locat
 - Vite
 - Lucide icons
 - Custom CSS; no mapping or charting service required for the demo
+
+## Case-study reference
+
+The National Disaster Operation Center has publicly identified several Nairobi flood-prone areas, including Westlands–Parklands, Nairobi River sections around Grogan and Gikomba, Kawangware, Kibra, Embakasi South–Mukuru, Makadara–Viwandani and Njiru–Ruai. This project uses a subset of those place names to frame its illustrative demo, not to assert official sensor locations or live risk classifications.
+
+Reference: [National Disaster Operation Center — Multi-Agency Disaster Emergency Response Meeting Held in Nairobi](https://ndoc.go.ke/multi-agency-disaster-emergency-response-meeting-held-nairobi).
